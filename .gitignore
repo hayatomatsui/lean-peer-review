@@ -1,0 +1,8 @@
+runs/
+__pycache__/
+*.pyc
+.DS_Store
+articles/
+.claude/
+# 学会の合意前の仮のルーブリック (公開しない)
+rubrics/shippai.md
